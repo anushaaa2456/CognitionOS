@@ -1,0 +1,183 @@
+{
+  "referenceNowIso": "2026-12-01T09:00:00Z",
+  "weights": {
+    "wF": 0.30,
+    "wM": 0.25,
+    "wR": 0.25,
+    "wS": 0.20,
+    "tauDays": 7,
+    "coverageFloor": 0.12
+  },
+  "preferences": {
+    "dailyAvailableHours": 4.0,
+    "bufferPercent": 15,
+    "preferredBlockMinutes": 60,
+    "freezeNext24Hours": true
+  },
+  "exams": [
+    {
+      "id": "ex-1",
+      "subjectId": "s-1",
+      "name": "EC-302 End-Sem",
+      "examType": "End-Semester",
+      "daysUntil": 5,
+      "totalMarks": 100,
+      "weightPercent": 50,
+      "scopedTopicIds": ["t-lti", "t-lap", "t-z"]
+    }
+  ],
+  "papers": [
+    { "id": "p-1", "subjectId": "s-1", "title": "2025", "year": 2025, "maxPaperMarks": 100, "totalAvailableMarks": 120, "extractionStatus": "clean_text" },
+    { "id": "p-2", "subjectId": "s-1", "title": "2024", "year": 2024, "maxPaperMarks": 100, "totalAvailableMarks": 120, "extractionStatus": "clean_text" },
+    { "id": "p-3", "subjectId": "s-1", "title": "2023", "year": 2023, "maxPaperMarks": 100, "totalAvailableMarks": 100, "extractionStatus": "clean_text" }
+  ],
+  "topics": [
+    {
+      "id": "t-lti",
+      "subjectId": "s-1",
+      "unitName": "Unit 1",
+      "name": "LTI Systems & Convolution",
+      "description": "BIBO stability and convolution",
+      "estimatedDifficulty": 3,
+      "estimatedHours": 2.5,
+      "syllabusRelevance": 0.90,
+      "prerequisiteIds": [],
+      "coverageStatus": "covered",
+      "summaryNotes": []
+    },
+    {
+      "id": "t-lap",
+      "subjectId": "s-1",
+      "unitName": "Unit 3",
+      "name": "Laplace & Transfer Functions",
+      "description": "ROC and pole stability",
+      "estimatedDifficulty": 5,
+      "estimatedHours": 4.0,
+      "syllabusRelevance": 1.00,
+      "prerequisiteIds": ["t-lti"],
+      "coverageStatus": "covered",
+      "summaryNotes": []
+    },
+    {
+      "id": "t-z",
+      "subjectId": "s-1",
+      "unitName": "Unit 5",
+      "name": "Z-Transform & Discrete ROC",
+      "description": "Unit circle stability",
+      "estimatedDifficulty": 4,
+      "estimatedHours": 3.0,
+      "syllabusRelevance": 0.85,
+      "prerequisiteIds": ["t-lap"],
+      "coverageStatus": "missing",
+      "summaryNotes": []
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-1",
+      "paperId": "p-1",
+      "subjectId": "s-1",
+      "sourceType": "pyq",
+      "questionText": "BIBO stability",
+      "marks": 6,
+      "questionFormat": "Short Answer",
+      "cognitiveType": "definition",
+      "difficulty": 2,
+      "topicMappings": [{ "topicId": "t-lti", "marksShare": 6, "confidence": 0.95, "userVerified": true }]
+    },
+    {
+      "id": "q-2",
+      "paperId": "p-1",
+      "subjectId": "s-1",
+      "sourceType": "pyq",
+      "questionText": "Laplace ROC",
+      "marks": 18,
+      "questionFormat": "Numerical",
+      "cognitiveType": "application",
+      "difficulty": 4,
+      "topicMappings": [{ "topicId": "t-lap", "marksShare": 18, "confidence": 0.95, "userVerified": true }]
+    },
+    {
+      "id": "q-3",
+      "paperId": "p-2",
+      "subjectId": "s-1",
+      "sourceType": "pyq",
+      "questionText": "Laplace IVT",
+      "marks": 14,
+      "questionFormat": "Long Derivation",
+      "cognitiveType": "application",
+      "difficulty": 4,
+      "topicMappings": [{ "topicId": "t-lap", "marksShare": 14, "confidence": 0.93, "userVerified": true }]
+    },
+    {
+      "id": "q-4",
+      "paperId": "p-3",
+      "subjectId": "s-1",
+      "sourceType": "pyq",
+      "questionText": "Laplace transfer function",
+      "marks": 16,
+      "questionFormat": "Numerical",
+      "cognitiveType": "application",
+      "difficulty": 4,
+      "topicMappings": [{ "topicId": "t-lap", "marksShare": 16, "confidence": 0.94, "userVerified": true }]
+    }
+  ],
+  "learnerStates": [
+    {
+      "topicId": "t-lti",
+      "proficiency": 0.78,
+      "retention": 0.86,
+      "confidenceCalibration": 0.04,
+      "definitionCorrect": 4,
+      "definitionTotal": 5,
+      "applicationCorrect": 3,
+      "applicationTotal": 4,
+      "evidenceSource": "assessed",
+      "evidenceCount": 9,
+      "daysSinceLastPractice": 2,
+      "hoursCompleted": 1.5
+    },
+    {
+      "topicId": "t-lap",
+      "proficiency": 0.38,
+      "retention": 0.68,
+      "confidenceCalibration": 0.24,
+      "definitionCorrect": 8,
+      "definitionTotal": 10,
+      "applicationCorrect": 3,
+      "applicationTotal": 10,
+      "evidenceSource": "assessed",
+      "evidenceCount": 20,
+      "daysSinceLastPractice": 3,
+      "hoursCompleted": 1.0
+    },
+    {
+      "topicId": "t-z",
+      "proficiency": 0.20,
+      "retention": 0.80,
+      "confidenceCalibration": 0.0,
+      "definitionCorrect": 0,
+      "definitionTotal": 0,
+      "applicationCorrect": 0,
+      "applicationTotal": 0,
+      "evidenceSource": "self_reported",
+      "evidenceCount": 0,
+      "daysSinceLastPractice": 9,
+      "hoursCompleted": 0.0
+    }
+  ],
+  "expected": {
+    "topTopicId": "t-lap",
+    "topicBreakdowns": {
+      "t-lap": { "P": 1.0, "G": 0.7416, "U": 0.4895, "Q": 0.363, "recommendedActivity": "application_practice" },
+      "t-lti": { "P": 0.3926, "G": 0.3292, "U": 0.4895, "Q": 0.0633, "recommendedActivity": "mock_assessment" },
+      "t-z": { "P": 0.17, "G": 0.84, "U": 0.4895, "Q": 0.0699, "recommendedActivity": "concept_study" }
+    },
+    "schedule": {
+      "totalRequiredHours": 6.2,
+      "usableCapacityHours": 47.6,
+      "shortfallHours": 0.0,
+      "firstDayTopicId": "t-lap"
+    }
+  }
+}

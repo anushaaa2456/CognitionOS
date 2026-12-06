@@ -1,0 +1,31 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: cognition
+      POSTGRES_PASSWORD: cognition
+      POSTGRES_DB: cognitionos
+    ports:
+      - "5432:5432"
+    volumes:
+      - cognition_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U cognition -d cognitionos"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  api:
+    build:
+      context: ./backend
+    environment:
+      DATABASE_URL: postgresql+psycopg://cognition:cognition@postgres:5432/cognitionos
+      JWT_SECRET_KEY: change-me-in-production-cognitionos-32bytes
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  cognition_pgdata:

@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.git/
+backend/.venv/
+backend/**/__pycache__/
+backend/.pytest_cache/
+backend/uploads/
+backend/chroma_db/
+backend/tests/
+backend/evaluation/
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+backend/.env
+.env
+.env.*

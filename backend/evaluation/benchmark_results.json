@@ -1,0 +1,68 @@
+{
+  "knowledge_tracing": {
+    "dataset": "Longitudinal Multi-Skill Cohort (150 learners, 7,200 interactions)",
+    "train_learners": 100,
+    "test_learners": 50,
+    "test_interactions": 2400,
+    "fitted_bkt_params": {
+      "p_init": 0.45,
+      "p_transit": 0.18,
+      "p_slip": 0.08,
+      "p_guess": 0.2,
+      "forget_tau_days": 24.0
+    },
+    "models": {
+      "global_mean_baseline": {
+        "auc": 0.5,
+        "log_loss": 0.6723,
+        "brier": 0.2394,
+        "ece": 0.0579
+      },
+      "ewma_alpha_0_28": {
+        "auc": 0.695,
+        "log_loss": 0.6578,
+        "brier": 0.2193,
+        "ece": 0.0754
+      },
+      "bkt_standard": {
+        "auc": 0.7209,
+        "log_loss": 0.593,
+        "brier": 0.2025,
+        "ece": 0.0279
+      },
+      "bkt_with_forgetting": {
+        "auc": 0.7147,
+        "log_loss": 0.5975,
+        "brier": 0.205,
+        "ece": 0.0276
+      }
+    }
+  },
+  "pyq_mapping": {
+    "questions_evaluated": 36,
+    "topic_count": 12,
+    "keyword_overlap_baseline": {
+      "top1_accuracy": 0.9722,
+      "top2_recall": 0.9722,
+      "macro_f1": 0.9833
+    },
+    "cognitionos_dual_tfidf": {
+      "top1_accuracy": 1.0,
+      "top2_recall": 1.0,
+      "macro_f1": 1.0
+    }
+  },
+  "adaptive_scheduler": {
+    "simulations": 30,
+    "fixed_round_robin_baseline": {
+      "expected_exam_score_pct": 76.72,
+      "top2_high_yield_mastery_pct": 75.83
+    },
+    "cognitionos_adaptive_scheduler": {
+      "expected_exam_score_pct": 79.61,
+      "top2_high_yield_mastery_pct": 88.1,
+      "expected_score_gain_pts": 2.9,
+      "shortfall_detection_rate_pct": 100.0
+    }
+  }
+}

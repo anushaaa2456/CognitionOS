@@ -1,0 +1,38 @@
+[project]
+name = "cognitionos-backend"
+version = "0.1.0"
+description = "CognitionOS Academic Intelligence & Adaptive Learning FastAPI Backend"
+requires-python = ">=3.11"
+dependencies = [
+    "alembic>=1.14.0",
+    "fastapi>=0.115.0",
+    "httpx>=0.28.0",
+    "langchain>=1.5.2",
+    "langchain-chroma>=1.2.0",
+    "langchain-google-genai>=4.5.4",
+    "langchain-groq>=1.2.1",
+    "langchain-openai>=1.8.7",
+    "langchain-tavily>=0.2.18",
+    "langchain-text-splitters>=1.2.0",
+    "langgraph>=1.2.25",
+    "psycopg[binary]>=3.2.0",
+    "pydantic-settings>=2.7.0",
+    "pyjwt>=2.10.0",
+    "pymupdf>=1.25.0",
+    "pytesseract>=0.3.13",
+    "python-multipart>=0.0.20",
+    "python-pptx>=1.0.2",
+    "rapidocr-onnxruntime>=1.4.4",
+    "scikit-learn>=1.6.0",
+    "sqlalchemy>=2.0.36",
+    "uvicorn[standard]>=0.34.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

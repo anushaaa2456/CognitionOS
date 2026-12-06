@@ -1,0 +1,208 @@
+@import "tailwindcss";
+
+:root {
+  --bg-page: #F6F5F1;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #FAF9F5;
+  --bg-muted: #ECE9E0;
+  --text-primary: #171B26;
+  --text-secondary: #5A6272;
+  --border-primary: #E6E3DA;
+  --border-subtle: #EFECE5;
+  --node-selected-bg: #EEF2FF;
+}
+
+html.dark {
+  color-scheme: dark;
+  --bg-page: #0B0F17;
+  --bg-surface: #131926;
+  --bg-subtle: #182030;
+  --bg-muted: #222C40;
+  --text-primary: #F1F5F9;
+  --text-secondary: #94A3B8;
+  --border-primary: #273248;
+  --border-subtle: #1E283B;
+  --node-selected-bg: #1E2B48;
+}
+
+@layer base {
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+    transition: background-color 150ms ease, color 150ms ease;
+  }
+
+  .font-serif-editorial {
+    font-family: 'Newsreader', Georgia, serif;
+  }
+
+  .font-mono-data {
+    font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+/* Dark theme overrides for Academic Paper surfaces, typography, inputs, and badges */
+html.dark .bg-\[\#F6F5F1\] {
+  background-color: #0B0F17;
+}
+html.dark .bg-white,
+html.dark .bg-\[\#FFFFFF\] {
+  background-color: #131926;
+}
+html.dark .bg-\[\#FFFFFF\]\/95 {
+  background-color: rgba(19, 25, 38, 0.94);
+}
+html.dark .bg-white\/60 {
+  background-color: rgba(19, 25, 38, 0.72);
+}
+html.dark .bg-\[\#FAF9F5\] {
+  background-color: #182030;
+}
+html.dark .bg-\[\#ECE9E0\],
+html.dark .bg-\[\#EFECE5\],
+html.dark .hover\:bg-\[\#ECE9E0\]:hover,
+html.dark .hover\:bg-\[\#EFECE5\]:hover,
+html.dark .hover\:bg-\[\#F6F5F1\]:hover {
+  background-color: #222C40;
+}
+html.dark .bg-\[\#171B26\] {
+  background-color: #3D5AFE;
+}
+html.dark .hover\:bg-\[\#2A3142\]:hover {
+  background-color: #3048D9;
+}
+
+html.dark .text-\[\#171B26\] {
+  color: #F1F5F9;
+}
+html.dark .text-\[\#374151\],
+html.dark .text-\[\#3A4150\] {
+  color: #CBD5E1;
+}
+html.dark .text-\[\#5A6272\],
+html.dark .text-slate-600,
+html.dark .text-slate-700 {
+  color: #94A3B8;
+}
+html.dark .hover\:text-\[\#171B26\]:hover {
+  color: #F8FAFC;
+}
+
+html.dark .border-\[\#E6E3DA\],
+html.dark .border-\[\#C9C4B6\] {
+  border-color: #273248;
+}
+html.dark .border-\[\#EFECE5\],
+html.dark .divide-\[\#EFECE5\] > :not(:last-child) {
+  border-color: #1E283B;
+}
+
+/* Tinted status & provenance surfaces in dark mode */
+html.dark .bg-slate-100 {
+  background-color: #1E293B;
+}
+html.dark .hover\:bg-slate-200:hover {
+  background-color: #2A374E;
+}
+html.dark .border-slate-200 {
+  border-color: #334155;
+}
+html.dark .bg-indigo-50,
+html.dark .bg-indigo-50\/70 {
+  background-color: rgba(61, 90, 254, 0.16);
+}
+html.dark .border-indigo-200 {
+  border-color: rgba(99, 102, 241, 0.35);
+}
+html.dark .text-indigo-700,
+html.dark .text-indigo-950 {
+  color: #C7D2FE;
+}
+
+html.dark .bg-teal-50,
+html.dark .bg-teal-50\/40,
+html.dark .bg-teal-50\/70,
+html.dark .bg-teal-100 {
+  background-color: rgba(13, 148, 136, 0.16);
+}
+html.dark .border-teal-200 {
+  border-color: rgba(45, 212, 191, 0.32);
+}
+html.dark .text-teal-700,
+html.dark .text-teal-800,
+html.dark .text-teal-900,
+html.dark .text-teal-950 {
+  color: #99F6E4;
+}
+
+html.dark .bg-amber-50,
+html.dark .bg-amber-50\/50,
+html.dark .bg-amber-100 {
+  background-color: rgba(245, 158, 11, 0.16);
+}
+html.dark .border-amber-200 {
+  border-color: rgba(251, 191, 36, 0.35);
+}
+html.dark .text-amber-600,
+html.dark .text-amber-700,
+html.dark .text-amber-800 {
+  color: #FDE68A;
+}
+
+html.dark .bg-rose-50,
+html.dark .bg-rose-50\/40,
+html.dark .bg-rose-50\/50,
+html.dark .bg-rose-50\/70,
+html.dark .bg-rose-100 {
+  background-color: rgba(244, 63, 94, 0.16);
+}
+html.dark .border-rose-200 {
+  border-color: rgba(251, 113, 133, 0.35);
+}
+html.dark .text-rose-700,
+html.dark .text-rose-800,
+html.dark .text-rose-900,
+html.dark .text-rose-950 {
+  color: #FECDD3;
+}
+
+html.dark input,
+html.dark select,
+html.dark textarea {
+  background-color: #0F1521;
+  color: #F1F5F9;
+  border-color: #2A354D;
+}
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: #64748B;
+}
+
+html.dark .recharts-default-tooltip {
+  background-color: #131926 !important;
+  border-color: #273248 !important;
+  color: #F1F5F9 !important;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #D3D0C7;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B5B0A4;
+}
+html.dark ::-webkit-scrollbar-thumb {
+  background: #2D3B55;
+}
+html.dark ::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
